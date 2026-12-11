@@ -1,0 +1,18 @@
+{
+  "template": "three_rooms_5",
+  "rooms": ["room_A", "room_B", "room_C"],
+  "doors": {
+    "door_1": {"connects": ["room_A", "room_B"], "width": 0.9},
+    "door_2": {"connects": ["room_A", "room_C"], "width": 0.9, "zones": {"room_C": 1}}
+  },
+  "zones": {"room_C": [1, 2]},
+  "furniture": {
+    "table_1": {"room": "room_A"},
+    "drawer_1": {"room": "room_B", "width": 0.4},
+    "table_2": {"room": "room_B"},
+    "table_3": {"room": "room_C", "zone": 2}
+  },
+  "obstacles": {
+    "obstacle_1": {"room": "room_C", "between": [1, 2], "label": "좁은 통로", "gap": 0.5}
+  }
+}

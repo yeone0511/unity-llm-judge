@@ -1,0 +1,91 @@
+{
+  "task": {
+    "template": "three_rooms_1",
+    "level": 2,
+    "seed": 2003,
+    "instruction": "room_B에 있는 box_1을 가져와",
+    "goal": {
+      "holding": "box_1"
+    },
+    "max_steps": 30,
+    "agent": {
+      "room": "room_A",
+      "near": "table_1",
+      "carry_limit": 10
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "locked": false,
+      "open": false,
+      "width": 0.9,
+      "zones": {
+        "room_B": 1
+      }
+    },
+    "door_2": {
+      "connects": [
+        "room_B",
+        "room_C"
+      ],
+      "locked": true,
+      "key": "key_1",
+      "open": false,
+      "width": 0.9,
+      "zones": {
+        "room_B": 2
+      }
+    },
+    "door_3": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "locked": false,
+      "open": false,
+      "width": 0.9
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_A",
+      "open": false,
+      "width": 0.4
+    },
+    "table_2": {
+      "room": "room_B",
+      "zone": 2
+    },
+    "obstacle_1": {
+      "room": "room_B",
+      "between": [
+        1,
+        2
+      ],
+      "label": "낮은 칸막이",
+      "gap": 0.0
+    },
+    "key_1": {
+      "room": "room_B",
+      "on": "table_2",
+      "zone": 2,
+      "weight": 0.1,
+      "width": 0.05
+    },
+    "box_1": {
+      "room": "room_B",
+      "on": "table_2",
+      "zone": 2,
+      "weight": 8,
+      "width": 0.7
+    }
+  },
+  "answer": {
+    "solvable": false,
+    "path": [],
+    "path_length": null
+  }
+}

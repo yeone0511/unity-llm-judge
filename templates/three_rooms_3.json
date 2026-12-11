@@ -1,0 +1,18 @@
+{
+  "template": "three_rooms_3",
+  "rooms": ["room_A", "room_B", "room_C"],
+  "doors": {
+    "door_1": { "connects": ["room_A", "room_B"], "width": 0.9, "zones": { "room_B": 1 } },
+    "door_2": { "connects": ["room_B", "room_C"], "width": 0.9, "zones": { "room_B": 2 } },
+    "door_3": { "connects": ["room_A", "room_C"], "width": 0.9 }
+  },
+  "furniture": {
+    "table_1":  { "room": "room_A" },
+    "drawer_1": { "room": "room_A", "width": 0.4 },
+    "table_2":  { "room": "room_B", "zone": 2 },
+    "table_3":  { "room": "room_C" }
+  },
+  "obstacles": {
+    "obstacle_1": { "room": "room_B", "between": [1, 2], "gap": 0.5, "label": "틈이 있는 칸막이" }
+  }
+}

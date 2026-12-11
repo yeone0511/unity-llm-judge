@@ -1,0 +1,17 @@
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+# Python
+__pycache__/
+*.pyc
+.env
+LLM_logs/
+rejudge/
+# OS
+.DS_Store
